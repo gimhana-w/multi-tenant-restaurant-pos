@@ -1,0 +1,10 @@
+{
+  "name": "restaurant-cashier-pos",
+  "version": "1.0.0",
+  "description": "Small Restaurant Cashier & POS System with Access Controller and Online Transfer Support",
+  "scripts": {
+    "start:server": "cd server && node index.js",
+    "start:client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  }
+}
